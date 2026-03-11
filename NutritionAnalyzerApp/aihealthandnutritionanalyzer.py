@@ -12,7 +12,7 @@ if "user" not in st.session_state:
 user=st.session_state["user"]
 
 if user is None:
-    st.title("🤖🩺 AI Health & Nutrition Analyzer")
+    st.title("🤖🩺Health & Nutrition Analyzer")
     st.markdown("### Let's build your personalized health plan.")
 
     with st.form("setup_form"):
@@ -68,14 +68,14 @@ else: #Load Databases
     )
 
     if page == "🏠 Home":
-        st.title("🤖🩺 AI Health & Nutrition Analyzer")
+        st.title("🤖🩺Health & Nutrition Analyzer")
         st.write("Personalized health, diet, hydration and exercise recommendations.")
 
         st.header(f"Welcome! 👋")
         st.write("""
         Our AI system generates personalized nutrition plans, hydration tracking,
         workout suggestions and weekly meal planning based on your profile.
-        PROJECT BY : GROUP 1 SHARFIA, AKASH, AHANA, NOVESH, HARSH.
+        PROJECT BY : AKASH AND AASHU KR PANDEY.
         """)
         st.divider()
         show_dashboard(user)
