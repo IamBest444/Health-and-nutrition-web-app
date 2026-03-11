@@ -185,10 +185,10 @@ def show_dashboard(user):
     with c1:
         st.metric("Calories Eaten", f"{stats['eaten']:.0f}", f"Target: {target}")
     with c2:
-        st.metric("Calories Burnt",f"{stats["burnt"]:.0f}","Active" )
+        st.metric("Calories Burnt", f"{stats['burnt']:.0f}", "Active")
 
     with c3:
-        st.metric("Protein",f"{stats["protein"]}",f"Goal: {user["Targets"]["Protein"]}g  ")
+        st.metric("Protein", f"{stats['protein']}", f"Goal: {user['Targets']['Protein']}")
     df_w = load_data_safe(FILES["water_log"])
     w_today = 0
     if df_w is not None:
